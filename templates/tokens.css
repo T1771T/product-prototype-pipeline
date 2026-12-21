@@ -1,0 +1,28 @@
+/* Variant tokens: override semantic tokens only.
+   Usage: <html data-theme="replace-me">, load after the base CSS.
+   Do not override component rules here; tokenize hard-coded colors in the base first. */
+:root[data-theme="replace-me"] {
+  --bg: #f6f2e9;
+  --bg-2: #efe9dd;
+  --panel: #fffdf8;
+  --panel-2: #f8f4eb;
+  --panel-3: #eee7db;
+  --inset: #f3ede2;
+  --line: rgba(27, 24, 20, 0.12);
+  --line-strong: rgba(27, 24, 20, 0.22);
+  --text: #1b1814;
+  --muted: #5f594f;
+  --faint: #6b6458;
+  --accent: #b45309;
+  --accent-strong: #92400e;
+  --accent-ink: #fffaf2;
+  --violet: #6d5bd0;
+  --cyan: #0e7490;
+  --danger: #b42318;
+  --danger-bg: rgba(180, 35, 24, 0.1);
+  --success: #18794e;
+  --success-bg: rgba(24, 121, 78, 0.1);
+  --warning: #a15c00;
+  --warning-bg: rgba(161, 92, 0, 0.1);
+  --info-bg: rgba(109, 91, 208, 0.1);
+}

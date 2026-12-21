@@ -1,0 +1,54 @@
+{
+  "id": "replace-me",
+  "type": "color | style | industry | color+style | industry+style+color",
+  "basedOn": "{{PRODUCT}}",
+  "industry": "general",
+  "status": "spec",
+  "date": "{{DATE}}",
+  "owner": "",
+  "intent": "One sentence: what changes and why.",
+  "styleAxes": {
+    "density": "standard",
+    "geometry": "soft",
+    "colorTemperature": "neutral",
+    "typography": "grotesk",
+    "imagery": "abstract",
+    "motion": "functional",
+    "tone": "neutral"
+  },
+  "color": {
+    "tokenFile": "tokens.css",
+    "mode": "dark",
+    "brandMapping": "primary"
+  },
+  "invariants": [
+    "core flow",
+    "state model",
+    "async exits",
+    "failure recovery",
+    "pre-action checks",
+    "irreversible-action confirmation",
+    "WCAG 2.2 AA target",
+    "copy baseline",
+    "prototype boundary",
+    "one source of truth per layer"
+  ],
+  "addedStates": [],
+  "removedStates": [],
+  "compliance": [],
+  "acceptance": [
+    "Baseline acceptance scenarios remain green."
+  ],
+  "checks": {
+    "axeStates": [],
+    "axeViolations": null,
+    "contrast": null,
+    "tests": null,
+    "keyboard": null,
+    "reducedMotion": null,
+    "mobile390": null,
+    "screenshots": []
+  },
+  "screenshots": [],
+  "notes": "Specification only until implementation and verification are complete."
+}
