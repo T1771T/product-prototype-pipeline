@@ -1,3 +1,6 @@
+> **这是 `product-prototype-pipeline` 组合技能的 AIGC 测试案例，不是最终技能仓库。**  
+> 最终技能见 [T1771T/product-prototype-pipeline](https://github.com/T1771T/product-prototype-pipeline)。
+
 # FrameTalk — AIGC 视频生成平台产品原型
 
 > 一个虚构的 AIGC 视频工作室，用来演示「产品原型 + 交互规范 + 验收」如何串成一条完整流程。  
