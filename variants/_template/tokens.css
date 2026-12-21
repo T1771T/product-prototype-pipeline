@@ -1,0 +1,62 @@
+/* ============================================================
+   FrameTalk variant tokens — template
+   ============================================================
+   Usage:
+     1. Copy this file to variants/<id>/tokens.css.
+     2. Set <html data-theme="<id>"> (or use data-style for style axes).
+     3. Load it AFTER styles.css.
+   Rules:
+     - Override semantic tokens, not component rules.
+     - Do not override component rules here; if a component still uses
+       hard-coded hex/rgba, tokenize it in the base first.
+     - Re-run contrast/axe on all states; a palette is not "done" until it passes.
+   The palette below is an illustration (warm paper / light); validate it.
+   ============================================================ */
+
+:root[data-theme="replace-me"] {
+  /* surfaces */
+  --bg: #f6f2e9;
+  --bg-2: #efe9dd;
+  --panel: #fffdf8;
+  --panel-2: #f8f4eb;
+  --panel-3: #eee7db;
+  --inset: #f3ede2;
+
+  /* lines */
+  --line: rgba(27, 24, 20, 0.12);
+  --line-strong: rgba(27, 24, 20, 0.22);
+
+  /* text */
+  --text: #1b1814;
+  --muted: #5f594f;
+  --faint: #6b6458;
+
+  /* brand & state */
+  --accent: #b45309;
+  --accent-strong: #92400e;
+  --accent-ink: #fffaf2;
+  --violet: #6d5bd0;
+  --cyan: #0e7490;
+  --danger: #b42318;
+  --danger-bg: rgba(180, 35, 24, 0.1);
+  --success: #18794e;
+  --success-bg: rgba(24, 121, 78, 0.1);
+  --warning: #a15c00;
+  --warning-bg: rgba(161, 92, 0, 0.1);
+  --info-bg: rgba(109, 91, 208, 0.1);
+
+  /* shadows & focus */
+  --shadow-1: 0 12px 32px rgba(27, 24, 20, 0.12);
+  --shadow-2: 0 24px 80px rgba(27, 24, 20, 0.18);
+}
+
+/* Optional: style tokens are only effective if base components consume them.
+   The current prototype still has hard-coded radii/densities; tokenize first.
+
+:root[data-style="editorial"] {
+  --radius-s: 4px;
+  --radius-m: 8px;
+  --radius-l: 12px;
+  --radius-xl: 16px;
+}
+*/

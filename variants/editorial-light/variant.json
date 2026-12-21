@@ -1,0 +1,55 @@
+{
+  "id": "editorial-light",
+  "type": "color+style",
+  "basedOn": "studio-dark",
+  "industry": "general",
+  "status": "spec",
+  "date": "2026-12-21",
+  "owner": "",
+  "intent": "A paper-like editorial workspace: warm neutrals, darker ink, serif display, lower motion; for brand/content teams that review copy and timing.",
+  "styleAxes": {
+    "density": "airy",
+    "geometry": "soft",
+    "colorTemperature": "warm",
+    "typography": "editorial",
+    "imagery": "photo",
+    "motion": "minimal",
+    "tone": "formal"
+  },
+  "color": {
+    "tokenFile": "tokens.css",
+    "mode": "light",
+    "brandMapping": "accent"
+  },
+  "invariants": [
+    "core flow",
+    "state model",
+    "async four exits",
+    "failure recovery",
+    "generation pre-checks",
+    "irreversible-action confirmation",
+    "WCAG 2.2 AA target",
+    "copy baseline",
+    "prototype boundary",
+    "one source of truth per layer"
+  ],
+  "addedStates": [],
+  "removedStates": [],
+  "compliance": [],
+  "acceptance": [
+    "Baseline AS-01 to AS-17 remain green.",
+    "New: every surface in the light theme passes contrast; all generation/error/empty/offline states remain visually distinct."
+  ],
+  "checks": {
+    "axeStates": [],
+    "axeViolations": null,
+    "contrast": null,
+    "tests": null,
+    "keyboard": null,
+    "reducedMotion": null,
+    "mobile390": null,
+    "screenshots": []
+  },
+  "screenshots": [],
+  "notes": "Spec only. Not wired into index.html. Requires tokenizing cover/video/shadow hard-coded colors before it can be a real light theme."
+}
