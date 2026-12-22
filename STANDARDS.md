@@ -1,6 +1,6 @@
 # 组合规范与标准 — product-prototype-pipeline
 
-本文件说明“多个插件组合成的技能”本身的标准，不依赖某个示例产品。AIGC 视频平台只是 `examples/frametalk.md` 中的测试案例。
+本文件说明“多个插件组合成的技能”本身的标准，不依赖某个示例产品。AIGC 视频平台只是 `examples/frametalk/` 中的测试案例（案例说明：`examples/frametalk.md`）。
 
 ## 1. 目的与范围
 
@@ -116,4 +116,4 @@
 
 ## 10. 与示例的关系
 
-FrameTalk 是**一个测试案例**，用于验证门禁/产物/证据能够串起来；它不是本技能的标准，也不是必需的产品领域。案例见 `examples/frametalk.md`。本文件中的所有标准均以示例之外的产品为适用对象。
+FrameTalk 是**一个测试案例**，用于验证门禁/产物/证据能够串起来；它不是本技能的标准，也不是必需的产品领域。案例见 `examples/frametalk/`（案例说明：`examples/frametalk.md`）。本文件中的所有标准均以示例之外的产品为适用对象。

@@ -3,7 +3,7 @@ name: product-prototype-pipeline
 description: Compose research, experience-contract, UX rule, flow/acceptance, visual-system, OpenUI, and audit skills into a gated workflow that turns a product idea into a clickable prototype plus handoff specs. Use for product prototype design, interaction specification, design systems, flow/state/accessibility/acceptance work, or when asked to combine multiple Agent Skills. Not for production-only implementation or company-level business decisions. Optional integrations: superpowers, emilkowalski/skills, BMAD-METHOD, awesome-design-md, ui-ux-pro-max, spec-kit, OpenSpec, OpenUI, web-design-guidelines.
 license: MIT
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
   author: T1771T
 ---
 
@@ -149,7 +149,7 @@ Stop and report blockers instead of guessing when:
 
 ## Test case
 
-See `examples/frametalk.md`: the AIGC video platform prototype is a **test case** that exercised this pipeline with a static HTML prototype. It is not the skill's required domain.
+See `examples/frametalk/` (full prototype and artifacts) and `examples/frametalk.md` (case study): the AIGC video platform prototype is a **test case** that exercised this pipeline with a static HTML prototype. It is not the skill's required domain.
 
 ## References
 

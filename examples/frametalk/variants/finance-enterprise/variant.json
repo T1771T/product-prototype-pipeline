@@ -1,0 +1,68 @@
+{
+  "id": "finance-enterprise",
+  "type": "industry+style+color",
+  "basedOn": "studio-dark",
+  "industry": "finance-enterprise",
+  "status": "spec",
+  "date": "2026-12-21",
+  "owner": "",
+  "intent": "A restraint-first enterprise finance workspace: high-density information, formal typography, minimal motion, audit/approval/permission states, and compliance-oriented copy.",
+  "styleAxes": {
+    "density": "compact",
+    "geometry": "sharp",
+    "colorTemperature": "neutral",
+    "typography": "grotesk",
+    "imagery": "abstract",
+    "motion": "minimal",
+    "tone": "formal"
+  },
+  "color": {
+    "tokenFile": "",
+    "mode": "light",
+    "brandMapping": "outline"
+  },
+  "invariants": [
+    "core flow",
+    "state model",
+    "async four exits",
+    "failure recovery",
+    "generation pre-checks",
+    "irreversible-action confirmation",
+    "WCAG 2.2 AA target",
+    "copy baseline",
+    "prototype boundary",
+    "one source of truth per layer"
+  ],
+  "addedStates": [
+    "approval",
+    "audit",
+    "permission-denied",
+    "session-expiry",
+    "mfa"
+  ],
+  "removedStates": [],
+  "compliance": [
+    "audit trail",
+    "data retention",
+    "privacy",
+    "access control",
+    "MFA",
+    "industry-specific legal review"
+  ],
+  "acceptance": [
+    "Baseline AS-01 to AS-17 remain green.",
+    "New: approval/audit/permission/session states are testable; access is denied without permission; audit events are visible; no real PII is present."
+  ],
+  "checks": {
+    "axeStates": [],
+    "axeViolations": null,
+    "contrast": null,
+    "tests": null,
+    "keyboard": null,
+    "reducedMotion": null,
+    "mobile390": null,
+    "screenshots": []
+  },
+  "screenshots": [],
+  "notes": "Spec only. This is an industry variant: it adds states/compliance and must not delete core states. Requires legal/security/domain-expert review before implementation."
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 — 2026-12-22
+
+- Merge the FrameTalk AIGC test case into `examples/frametalk/` in this repository; archive the former standalone repo.
+- Update links/case study and bump version.
+
 ## 0.2.0 — 2026-12-22
 
 - Add Chinese standards, usage, and cautions documents: `STANDARDS.md`, `USAGE.md`, `CAUTIONS.md`.

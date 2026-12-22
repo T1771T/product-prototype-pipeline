@@ -1,6 +1,6 @@
 # 使用方式 — product-prototype-pipeline
 
-本文件说明如何安装、触发、运行和验证这个组合技能。示例只放在 `examples/frametalk.md`，不属于使用前提。
+本文件说明如何安装、触发、运行和验证这个组合技能。示例放在 `examples/frametalk/`（案例说明：`examples/frametalk.md`），不属于使用前提。
 
 ## 1. 安装
 
@@ -170,4 +170,4 @@ variants/
 
 ## 11. 示例
 
-`examples/frametalk.md` 是一个 AIGC 视频平台的测试案例；它不是使用本技能的前提，也不是本技能的最终领域。先用自己的产品验证，再决定是否推广到行业变体。
+`examples/frametalk/` 是一个 AIGC 视频平台的测试案例（案例说明：`examples/frametalk.md`）；它不是使用本技能的前提，也不是本技能的最终领域。先用自己的产品验证，再决定是否推广到行业变体。

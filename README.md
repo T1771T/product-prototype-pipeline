@@ -2,12 +2,12 @@
 
 > A **meta-skill** that combines eight public Agent Skills into one gated workflow for product prototype design: research → experience contract → flow/states → visual system → accessibility/acceptance → implementation → verification.
 
-**The AIGC video platform prototype (FrameTalk) is a test case, not this skill's final content.** The reusable deliverable is the composition and its artifacts. The test case lives in a separate repo: [T1771T/frametalk-aigc-video-prototype](https://github.com/T1771T/frametalk-aigc-video-prototype).
+**The AIGC video platform prototype (FrameTalk) is a test case, not this skill's final content.** The reusable deliverable is the composition and its artifacts. The full test case lives inside this repo at [`examples/frametalk/`](examples/frametalk/) (the former standalone repo is archived).
 
 ![Skill](https://img.shields.io/badge/skill-product--prototype--pipeline-blue)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Version](https://img.shields.io/badge/version-0.2.0-lightgrey)
+![Version](https://img.shields.io/badge/version-0.3.0-lightgrey)
 
 ## 中文文档
 
@@ -63,6 +63,7 @@ Counting: 8 categories; 10 public repos if spec-kit/OpenSpec and OpenUI/framewor
 | [`templates/`](templates/) | Artifact templates (EXPERIENCE, FLOW, STATES, DESIGN, A11Y, ACCEPTANCE, etc.) |
 | [`scripts/scaffold.py`](scripts/scaffold.py) | Create a project skeleton |
 | [`scripts/check.py`](scripts/check.py) | Validate required artifacts/placeholders |
+| [`examples/frametalk/`](examples/frametalk/) | Full AIGC test case: prototype, docs, screenshots, variants, tests |
 | [`examples/frametalk.md`](examples/frametalk.md) | The AIGC test case case study |
 | [`tests/test_scripts.sh`](tests/test_scripts.sh) | Script smoke tests (scaffold/check/strict/lean/variant) |
 
@@ -134,7 +135,7 @@ See [`references/pipeline.md`](references/pipeline.md).
 
 ## Test case
 
-[`examples/frametalk.md`](examples/frametalk.md) describes how this pipeline produced the AIGC video platform prototype. The prototype exercised G0–G8 with a static HTML build and 32 checks; it is **one test case**, not the required domain. The separate demo repo is [T1771T/frametalk-aigc-video-prototype](https://github.com/T1771T/frametalk-aigc-video-prototype).
+[`examples/frametalk.md`](examples/frametalk.md) describes how this pipeline produced the AIGC video platform prototype. The prototype exercised G0–G8 with a static HTML build and 32 checks; it is **one test case**, not the required domain. The full example lives in [`examples/frametalk/`](examples/frametalk/); the former standalone repo is archived.
 
 ## Tests
 
@@ -146,11 +147,11 @@ Expected: `test_scripts: OK`. The scripts use only the Python standard library; 
 
 ## Status and limits
 
-- Version 0.2.0; the composite method, standards, usage, and cautions are documented; helper scripts are tested.
+- Version 0.3.0; the composite method, standards, usage, and cautions are documented; helper scripts are tested.
 - The eight underlying skills are not bundled; their licenses/versions are separate.
 - This skill does not replace user research, legal/compliance review, or manual accessibility testing.
 - It is not a production implementation pipeline; it produces prototypes and handoff specifications.
-- The example is private if its repo is private; use your own product to validate.
+- The AIGC example is included under `examples/frametalk/`; this repository is private. Use your own product to validate.
 
 ## License
 

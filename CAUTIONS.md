@@ -97,4 +97,4 @@
 
 ## 9. 示例相关提醒
 
-`examples/frametalk.md` 是测试案例：它的 32 checks/axe 20 状态只证明那个静态原型，不证明你的产品/模型/权限/合规。不要把它当作模板直接复制到其他行业；按 `STANDARDS.md` 和 `references/variants.md` 重新做行业画像、状态、合规和验收。
+`examples/frametalk/`（案例说明：`examples/frametalk.md`）是测试案例：它的 32 checks/axe 20 状态只证明那个静态原型，不证明你的产品/模型/权限/合规。不要把它当作模板直接复制到其他行业；按 `STANDARDS.md` 和 `references/variants.md` 重新做行业画像、状态、合规和验收。

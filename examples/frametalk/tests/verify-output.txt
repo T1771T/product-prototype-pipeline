@@ -1,0 +1,36 @@
+PASS  dashboard loads
+PASS  axe: dashboard
+PASS  axe: step 1
+PASS  empty topic shows error summary
+PASS  error summary receives focus
+PASS  step 2 loads
+PASS  axe: step 2
+PASS  voice select disabled when voice off
+PASS  storyboard has 3 scenes
+PASS  axe: storyboard
+PASS  scene prompt saved
+PASS  scene regeneration completes
+PASS  empty storyboard state
+PASS  storyboard regenerates from empty
+PASS  generation view opens
+PASS  generation succeeds
+PASS  review opens
+PASS  axe: review
+PASS  player plays
+PASS  axe: export dialog
+PASS  4k is gated
+PASS  1080p export completes
+PASS  feedback validates empty
+PASS  feedback submits
+PASS  axe: demo dialog
+PASS  empty dashboard state
+PASS  axe: empty dashboard
+PASS  mobile dashboard loads
+PASS  axe: mobile dashboard
+PASS  mobile wizard loads
+PASS  axe: mobile wizard
+PASS  no browser console/page errors
+
+--- summary ---
+passed: 32  failed: 0
+ALL CHECKS PASSED

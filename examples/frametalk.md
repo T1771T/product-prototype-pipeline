@@ -43,7 +43,7 @@ The visual source of truth was `awesome-design-md` / `DESIGN.md`; BMAD owned `EX
 
 ## Evidence
 
-- Repo: [T1771T/frametalk-aigc-video-prototype](https://github.com/T1771T/frametalk-aigc-video-prototype)
+- In this repo: [`examples/frametalk/`](frametalk/) (the former standalone repo is archived)
 - `tests/verify.py`: 32 passed / 0 failed.
 - axe-core: 20 page/state scans, 0 violations (script covers 10).
 - Not verified: real screen reader, 200%/400% zoom, real video/audio, persistence, user testing.
