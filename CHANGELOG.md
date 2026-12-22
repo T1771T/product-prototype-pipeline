@@ -2,7 +2,7 @@
 
 ## 0.3.0 — 2026-12-22
 
-- Merge the FrameTalk AIGC test case into `examples/frametalk/` in this repository; archive the former standalone repo.
+- Merge the FrameTalk AIGC test case into `examples/frametalk/` in this repository; merge the former standalone repo's full commit history into this repository and delete the former repo.
 - Update links/case study and bump version.
 
 ## 0.2.0 — 2026-12-22

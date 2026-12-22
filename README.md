@@ -2,7 +2,7 @@
 
 > A **meta-skill** that combines eight public Agent Skills into one gated workflow for product prototype design: research → experience contract → flow/states → visual system → accessibility/acceptance → implementation → verification.
 
-**The AIGC video platform prototype (FrameTalk) is a test case, not this skill's final content.** The reusable deliverable is the composition and its artifacts. The full test case lives inside this repo at [`examples/frametalk/`](examples/frametalk/) (the former standalone repo is archived).
+**The AIGC video platform prototype (FrameTalk) is a test case, not this skill's final content.** The reusable deliverable is the composition and its artifacts. The full test case lives inside this repo at [`examples/frametalk/`](examples/frametalk/); its legacy commit history is merged into this repository and the former standalone repo was deleted.
 
 ![Skill](https://img.shields.io/badge/skill-product--prototype--pipeline-blue)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-brightgreen)
@@ -135,7 +135,7 @@ See [`references/pipeline.md`](references/pipeline.md).
 
 ## Test case
 
-[`examples/frametalk.md`](examples/frametalk.md) describes how this pipeline produced the AIGC video platform prototype. The prototype exercised G0–G8 with a static HTML build and 32 checks; it is **one test case**, not the required domain. The full example lives in [`examples/frametalk/`](examples/frametalk/); the former standalone repo is archived.
+[`examples/frametalk.md`](examples/frametalk.md) describes how this pipeline produced the AIGC video platform prototype. The prototype exercised G0–G8 with a static HTML build and 32 checks; it is **one test case**, not the required domain. The full example lives in [`examples/frametalk/`](examples/frametalk/); its legacy history is merged into this repository and the former standalone repo was deleted.
 
 ## Tests
 

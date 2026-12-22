@@ -43,7 +43,7 @@ The visual source of truth was `awesome-design-md` / `DESIGN.md`; BMAD owned `EX
 
 ## Evidence
 
-- In this repo: [`examples/frametalk/`](frametalk/) (the former standalone repo is archived)
+- In this repo: [`examples/frametalk/`](frametalk/) (legacy history merged; former standalone repo deleted)
 - `tests/verify.py`: 32 passed / 0 failed.
 - axe-core: 20 page/state scans, 0 violations (script covers 10).
 - Not verified: real screen reader, 200%/400% zoom, real video/audio, persistence, user testing.
