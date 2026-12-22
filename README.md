@@ -1,5 +1,9 @@
 # Product Prototype Pipeline
 
+**English** | [简体中文](README.zh-CN.md)
+
+> 中文简介：`product-prototype-pipeline` 是一个把 8 个公开 Agent Skills 组合成带门禁工作流的复合技能，用于产品原型、交互规范、设计系统、流程/状态、无障碍和验收。FrameTalk 只是测试案例。完整中文说明见 [README.zh-CN.md](README.zh-CN.md)。
+
 > A **meta-skill** that combines eight public Agent Skills into one gated workflow for product prototype design: research → experience contract → flow/states → visual system → accessibility/acceptance → implementation → verification.
 
 **The AIGC video platform prototype (FrameTalk) is a test case, not this skill's final content.** The reusable deliverable is the composition and its artifacts. The full test case lives inside this repo at [`examples/frametalk/`](examples/frametalk/); its legacy commit history is merged into this repository and the former standalone repo was deleted.
@@ -7,10 +11,11 @@
 ![Skill](https://img.shields.io/badge/skill-product--prototype--pipeline-blue)
 ![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Version](https://img.shields.io/badge/version-0.3.0-lightgrey)
+![Version](https://img.shields.io/badge/version-0.3.1-lightgrey)
 
 ## 中文文档
 
+- [中文总览](README.zh-CN.md)
 - [组合规范与标准](STANDARDS.md)
 - [使用方式](USAGE.md)
 - [注意事项与停止线](CAUTIONS.md)
@@ -50,6 +55,7 @@ Counting: 8 categories; 10 public repos if spec-kit/OpenSpec and OpenUI/framewor
 
 | Path | Purpose |
 |---|---|
+| [`README.zh-CN.md`](README.zh-CN.md) | 中文总览与介绍 |
 | [`SKILL.md`](SKILL.md) | The Agent Skill: when to use, modes, gates, rules, stop lines |
 | [`STANDARDS.md`](STANDARDS.md) | 组合规范与标准（中文） |
 | [`USAGE.md`](USAGE.md) | 安装、触发、模式、脚本、验证（中文） |
@@ -147,7 +153,7 @@ Expected: `test_scripts: OK`. The scripts use only the Python standard library; 
 
 ## Status and limits
 
-- Version 0.3.0; the composite method, standards, usage, and cautions are documented; helper scripts are tested.
+- Version 0.3.1; the composite method, standards, usage, and cautions are documented; helper scripts are tested.
 - The eight underlying skills are not bundled; their licenses/versions are separate.
 - This skill does not replace user research, legal/compliance review, or manual accessibility testing.
 - It is not a production implementation pipeline; it produces prototypes and handoff specifications.

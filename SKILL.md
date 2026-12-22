@@ -3,7 +3,7 @@ name: product-prototype-pipeline
 description: Compose research, experience-contract, UX rule, flow/acceptance, visual-system, OpenUI, and audit skills into a gated workflow that turns a product idea into a clickable prototype plus handoff specs. Use for product prototype design, interaction specification, design systems, flow/state/accessibility/acceptance work, or when asked to combine multiple Agent Skills. Not for production-only implementation or company-level business decisions. Optional integrations: superpowers, emilkowalski/skills, BMAD-METHOD, awesome-design-md, ui-ux-pro-max, spec-kit, OpenSpec, OpenUI, web-design-guidelines.
 license: MIT
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
   author: T1771T
 ---
 
@@ -162,6 +162,7 @@ See `examples/frametalk/` (full prototype and artifacts) and `examples/frametalk
 - `STANDARDS.md` — 组合规范与标准（中文）。
 - `USAGE.md` — 安装与使用方式（中文）。
 - `CAUTIONS.md` — 注意事项与停止线（中文）。
+- `README.zh-CN.md` — 中文总览与介绍。
 - `templates/` — artifact templates.
 - `scripts/scaffold.py` — create a project skeleton.
 - `scripts/check.py` — validate required artifacts and placeholders.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1 — 2026-12-22
+
+- Add a full Chinese README (`README.zh-CN.md`) and a Chinese introduction/language switch in the main README.
+
 ## 0.3.0 — 2026-12-22
 
 - Merge the FrameTalk AIGC test case into `examples/frametalk/` in this repository; merge the former standalone repo's full commit history into this repository and delete the former repo.
