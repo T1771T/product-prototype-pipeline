@@ -6,7 +6,7 @@
 
 ### 作为 Agent Skill 安装
 
-仓库发布后：
+仓库已公开（public）：
 
 ```bash
 npx skills add https://github.com/T1771T/product-prototype-pipeline --skill product-prototype-pipeline

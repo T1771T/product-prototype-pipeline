@@ -69,7 +69,7 @@ Counting: 8 categories; 10 public repos if spec-kit/OpenSpec and OpenUI/framewor
 
 ## Install
 
-**If the repo is published:**
+**The repo is public — install:**
 
 ```bash
 npx skills add https://github.com/T1771T/product-prototype-pipeline --skill product-prototype-pipeline
@@ -151,7 +151,7 @@ Expected: `test_scripts: OK`. The scripts use only the Python standard library; 
 - The eight underlying skills are not bundled; their licenses/versions are separate.
 - This skill does not replace user research, legal/compliance review, or manual accessibility testing.
 - It is not a production implementation pipeline; it produces prototypes and handoff specifications.
-- The AIGC example is included under `examples/frametalk/`; this repository is private. Use your own product to validate.
+- The AIGC example is included under `examples/frametalk/`; this repository is public. Use your own product to validate.
 
 ## License
 
