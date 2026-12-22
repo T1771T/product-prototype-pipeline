@@ -1,5 +1,5 @@
-> **这是 `product-prototype-pipeline` 组合技能的 AIGC 测试案例，不是最终技能仓库。**  
-> 最终技能见 [T1771T/product-prototype-pipeline](https://github.com/T1771T/product-prototype-pipeline)。
+> **此仓库已合并到 [T1771T/product-prototype-pipeline](https://github.com/T1771T/product-prototype-pipeline) 的 `examples/frametalk/`，并归档保留。**  
+> 组合技能见 [product-prototype-pipeline](https://github.com/T1771T/product-prototype-pipeline)；这是 AIGC 测试案例。
 
 # FrameTalk — AIGC 视频生成平台产品原型
 
